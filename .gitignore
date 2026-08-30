@@ -16,15 +16,12 @@ test_snapshots/
 
 # IDE / editor
 .idea/
-.vscode/
 *.iml
 
 # Local AI tool config/state, never pushed
 .claude/
 
 # Environment / secrets
-.env
-.env.*
 !.env.example
 
 # Node / frontend tooling (if any)
@@ -41,3 +38,8 @@ yarn-error.log*
 
 # Local-only notes, never pushed
 issue.md
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
